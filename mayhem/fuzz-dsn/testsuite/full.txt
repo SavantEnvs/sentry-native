@@ -1,0 +1,1 @@
+https://username:password@example.com:8080/sub/path/42

@@ -1,0 +1,3 @@
+{"dsn":"https://foo@sentry.invalid/42"}
+{"type":"session"}
+{"sid":"c993afb6-b4ac-48a6-b61b-2558e601d65d","status":"ok","errors":0}

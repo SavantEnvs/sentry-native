@@ -1,0 +1,2 @@
+2674eb52d5874b13b560236d6c79ce8a-a0f9fdf04f1a63df-1
+sentry-trace_id=2674eb52d5874b13b560236d6c79ce8a,sentry-public_key=49d0f7386ad645858ae85020e393bef3,sentry-sample_rate=0.01337,sentry-sampled=true,sentry-org_id=1,sentry-release=foo%40bar,other=x

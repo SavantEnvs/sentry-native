@@ -1,0 +1,11 @@
+project: savantenvs/sentry-native
+target: fuzz-tracing
+
+cmds:
+  - cmd: /mayhem/fuzz_tracing
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-tracing/testsuite
